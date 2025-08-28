@@ -10,3 +10,5 @@ logger.emitter.on('messageLogged', (arg) => {
 logger.log('Hello World')
 
 console.log('Hello World')
+
+console.log('Modda le')
