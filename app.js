@@ -1,3 +1,5 @@
+//learning github using this
+
 const Logger = require('./logger');
 const logger = new Logger();
 
@@ -6,3 +8,5 @@ logger.emitter.on('messageLogged', (arg) => {
 });
 
 logger.log('Hello World')
+
+console.log('Hello World')
